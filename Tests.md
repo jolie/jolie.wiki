@@ -4,11 +4,12 @@ Tests for the Jolie interpreter and standard library are contained in the direct
 
 # How to run tests
 
+## Run all tests
 Tests are run automatically every time you run `mvn install` from the root directory.
 
 You can run just the tests either by issuing the command `mvn install -pl test` or by going inside of the `test` subdirectory and running `jolie test.ol`.
 
-# Run only a few tests
+## Run a few selected tests
 
 The test program accepts regular expressions as a parameter, in case you want to run only a few selected tests. For example, to run only tests whose names contain the string `expressions`, you can run the command `jolie test.ol ".*expressions.*"`.
 
