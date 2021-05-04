@@ -15,7 +15,7 @@ The test program accepts regular expressions as a parameter, in case you want to
 
 # Create a new test
 
-Create a new Jolie program inside of one of the subdirectories of `test`. To start with, you can simply copy the `test_template.ol` file and rename it appropriately. The file contains instructions on how to write the test.
+Create a new Jolie program inside of one of the subdirectories of `test`. To start with, you can simply copy the [primitives/test-template.ol](https://github.com/jolie/jolie/blob/master/test/primitives/test-template.ol) file and rename it appropriately. The file contains instructions on how to write the test.
 
 You must place your test program inside of a subdirectory of `test`. There are already a few subdirectories, for example:
 
