@@ -29,7 +29,7 @@ In general, if there is a fix (or feature like a new API) for version X, we want
 2. It is your responsibility that the pull request is minimal, by appropriate rebasing if necessary. If the pull request is too long to be reviewed, it might be closed and you might be asked to make it more manageable to review.
 3. Well made pull requests will be given priority.
 
-# Alternative 1: stable and master branches
+# Alternative 2: stable and master branches
 
 # Branch structure
 
