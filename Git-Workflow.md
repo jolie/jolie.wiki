@@ -50,3 +50,6 @@ In general, if there is a fix (or feature like a new API) for version X, we want
 1. When you make a pull request, the maintainer examines it as soon as reasonably possible. If it is satisfactory, it is merged. If modifications are needed, the pull request will be closed with comments and you might be asked to reopen it once you complete the necessary modifications.
 2. It is your responsibility that the pull request is minimal, by appropriate rebasing if necessary. If the pull request is too long to be reviewed, it might be closed and you might be asked to make it more manageable to review.
 3. Well made pull requests will be given priority.
+
+# Diagram
+![Diagram of jolie branches](https://raw.githubusercontent.com/jolie/docs/v1.10.x/src/images/branches-jolie.svg)
