@@ -1,3 +1,5 @@
+# This page is outdated and will be replaced by the documentation on JPM
+
 # Preparation
 
 Install:
